@@ -32,7 +32,8 @@ class Solution {
             if (top >= 0 && (Math.abs(stack[top] - c) == 1 || Math.abs(stack[top] - c) == 25)) {
                 top--;
             } else {
-                stack[++top] = c;
+                top++;
+                stack[top] = c;
             }
         }
 
